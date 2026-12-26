@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Write the one-line battery entry to the output file."""
+"""Write the one-line battery entry to the output file.
+
+Gate: LINE must stay a single line, at most 140 characters, and start
+with "12%" so the joke lands before any truncation. Do not reword LINE
+without re-checking that length and opening.
+"""
 
 import os
 import sys
